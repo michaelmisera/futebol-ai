@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Futebol AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>⚽ Futebol AI</h1>
+
+    <div style="text-align:center;margin-bottom:20px;">
+        <button onclick="atualizarDados()">
+            🔄 Atualizar Base de Dados
+        </button>
+    </div>
+
+    <div class="card">
+
+        <h2>Prever Partida</h2>
+
+        <label>Campeonato</label>
+        <select id="competition" onchange="trocarCampeonato()"></select>
+        <select id="homeTeam"></select>
+
+        <select id="awayTeam"></select>
+
+        <button onclick="predictMatch()">
+            Prever
+        </button>
+
+        <div id="resultado" class="resultado"></div>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Tabela</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Pos</th>
+                    <th>Time</th>
+                    <th>Pontos</th>
+                    <th>SG</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="tabela">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
